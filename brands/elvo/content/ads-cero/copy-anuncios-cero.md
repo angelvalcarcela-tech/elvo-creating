@@ -42,3 +42,10 @@ Todo se crea EN PAUSA; Angel confirma antes de activar. CTA del anuncio: "Enviar
 - Título: Con respaldo, no solo promesas
 - Descripción: Licencia sanitaria y eficiencia nivel 1
 - Nota: certificados chinos (Guangdong); pruebas de remoción son del R200, no mencionar porcentajes. Sin NSF.
+
+## Versión visual con IA (carpeta ia/)
+8 · Helada y caliente — Título: Helada. Caliente. Al instante. · Texto: Agua a 6 °C o a 98 °C en un solo equipo, sin instalación. Escríbenos por WhatsApp.
+9 · Bebé — Título: Fórmula de bebé a 45° · Texto: Programa 45° y llena el biberón a la temperatura de fórmula. 8 temperaturas en pantalla. Escríbenos por WhatsApp.
+10 · 8 temperaturas — Título: 8 temperaturas. Tú eliges. · Texto: De 6° helada a 98° para tu té. Escríbenos por WhatsApp.
+11 · No es solo un filtro — Título: No es solo un filtro · Texto: Ósmosis inversa + UV, agua helada y caliente, sin instalación. Escríbenos por WhatsApp.
+Nota: en las fotos de IA la pantalla del equipo es ilustrativa (no usar para mostrar valores reales).
