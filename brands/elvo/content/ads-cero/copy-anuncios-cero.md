@@ -25,3 +25,20 @@ Todo se crea EN PAUSA; Angel confirma antes de activar. CTA del anuncio: "Enviar
 - 6 °C vs 15 °C de agua fría según manual del proveedor (si es 15 °C, cambiar "6°" en creativos 1 y 3).
 - Precio lista S/2,199 tachado (la web muestra S/2,800).
 - "6 cuotas sin intereses" y "30 días de prueba" vigentes.
+
+## 5 · No es solo un filtro (5-no-es-solo-un-filtro_*)
+- Texto principal: Agua helada a 6 °C, caliente a 98 °C, 8 temperaturas, ósmosis inversa + UV y sin instalación. Compara bien antes de elegir y escríbenos por WhatsApp.
+- Título: No es solo un filtro
+- Descripción: Helada, caliente y sin instalación
+
+## 6 · Míralo funcionar antes de pagar (6-pruebalo-antes_*)
+- Texto principal: Te lo llevamos, lo ves funcionar en tu casa y pagas ahí mismo. 30 días de prueba y 1 año de garantía. Escríbenos por WhatsApp.
+- Título: Míralo funcionar antes de pagar
+- Descripción: 30 días de prueba · 1 año de garantía
+- Confirmar: cobertura/zonas donde se hace la demostración y pago al recibir.
+
+## 7 · Con respaldo (7-respaldo_*)
+- Texto principal: Licencia sanitaria para el equipo y los filtros, eficiencia nivel 1 y ósmosis inversa + UV. Pide los certificados por WhatsApp.
+- Título: Con respaldo, no solo promesas
+- Descripción: Licencia sanitaria y eficiencia nivel 1
+- Nota: certificados chinos (Guangdong); pruebas de remoción son del R200, no mencionar porcentajes. Sin NSF.
