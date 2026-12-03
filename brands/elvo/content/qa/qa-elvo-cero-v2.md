@@ -20,7 +20,7 @@ El filtro PAC se cambia cada 8 a 12 meses y el ROC cada 12 a 36 meses. La pantal
 Autolimpieza (Pipe Cleaning): mantén 3 s y presiona dispensar; dura 18 minutos. Úsala tras varios días sin usar el equipo, y como mantenimiento después de meses de uso.
 
 **7. ¿Qué temperaturas da? ¿Sirve para el biberón?**
-Agua caliente a más de 90 °C, con 18 L/h. Agua fría hasta 6 °C, con 0,9 L/h, así que no es instantánea. Trae 8 temperaturas: 6 Agua fría, 36,5 Agua tibia, **45 Fórmula de bebé**, 55 Agua de miel, 65 Té de flores, 75 Café, 85 Té verde y 98 Té negro. Eliges el volumen en ml. Para bebés: el agua queda con muy pocos minerales; consulta a tu pediatra sobre el uso en fórmula.
+Agua caliente a más de 90 °C, con 18 L/h. Agua fría hasta 6 °C, con 0,9 L/h, así que no es instantánea. Trae 8 temperaturas: 6 Agua fría, 36,5 Agua tibia, **45 Fórmula de bebé**, 55 Agua de miel, 65 Té de flores, 75 Café, 85 Té verde y 98 Té negro. Eliges el volumen en ml. Para bebés, consulta a tu pediatra sobre el uso en fórmula.
 
 **8. ¿Qué elimina? ¿Quita bacterias, metales, cloro o sarro?**
 En pruebas de laboratorio del Cero (modelo R200; según el fabricante, el R260 solo cambia el color), con agua preparada en laboratorio, redujo:
@@ -29,7 +29,7 @@ En pruebas de laboratorio del Cero (modelo R200; según el fabricante, el R260 s
 * cobre 99,56 %, cloro libre 98,5 %, nitratos 95 % y fluoruro 94 %
 * coliformes totales más de 99,9 % y bacteriófago (indicador de virus) más de 99,999 %
 
-La dureza total (sarro) bajó de 256 a menos de 1 mg/L en la prueba. Son resultados de laboratorio, no una garantía para el agua de cada casa. El agua queda con muy pocos minerales, propio de la ósmosis inversa; el Cero no remineraliza.
+La dureza total (sarro) bajó de 256 a menos de 1 mg/L en la prueba. Son resultados de laboratorio, no una garantía para el agua de cada casa.
 
 **9. ¿Qué certificaciones tiene?**
 
